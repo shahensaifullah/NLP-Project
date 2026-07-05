@@ -1,0 +1,6 @@
+{
+    "name":"nlp-container",
+    "build": {
+        "dockerfile":"./Dockerfile"
+    }
+}
